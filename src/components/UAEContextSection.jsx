@@ -76,13 +76,17 @@ export default function UAEContextSection() {
             </p>
           </div>
 
-          {/* UAE flag accent */}
-          <div className="flex items-center gap-2 bg-white border border-slate-200 rounded-xl px-5 py-4 shadow-sm self-start md:self-auto">
-            <div className="flex flex-col gap-0.5">
-              <div className="w-12 h-2 bg-green-600 rounded-sm" />
-              <div className="w-12 h-2 bg-white border border-slate-200 rounded-sm" />
-              <div className="w-12 h-2 bg-slate-900 rounded-sm" />
-              <div className="w-12 h-2 bg-red-600 rounded-sm" />
+          {/* UAE flag accent — correct layout: vertical red band left, three horizontal stripes right */}
+          <div className="flex items-center gap-3 bg-white border border-slate-200 rounded-xl px-5 py-4 shadow-sm self-start md:self-auto">
+            <div className="flex rounded overflow-hidden" style={{ width: 48, height: 32 }}>
+              {/* Red vertical band (left ~1/4) */}
+              <div className="bg-red-600" style={{ width: 12, height: 32, flexShrink: 0 }} />
+              {/* Three horizontal stripes (right ~3/4) */}
+              <div className="flex flex-col flex-1">
+                <div className="bg-green-600 flex-1" />
+                <div className="bg-white flex-1" />
+                <div className="bg-slate-900 flex-1" />
+              </div>
             </div>
             <div className="text-sm text-slate-600 font-medium">
               United Arab Emirates
