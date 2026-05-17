@@ -4,8 +4,11 @@ import HeroSection from "./components/HeroSection";
 import UAEContextSection from "./components/UAEContextSection";
 import ProblemSection from "./components/ProblemSection";
 import SimulationSection from "./components/SimulationSection";
+import DiffusionCalculator from "./components/DiffusionCalculator";
 import WhatThisTeachesSection from "./components/WhatThisTeachesSection";
+import DesignLabSection from "./components/DesignLabSection";
 import AIConnectionSection from "./components/AIConnectionSection";
+import RoadmapSection from "./components/RoadmapSection";
 import LimitationsSection from "./components/LimitationsSection";
 import SourcesSection from "./components/SourcesSection";
 
@@ -34,11 +37,19 @@ export default function App() {
         <SimulationSection sectionRef={simRef} />
       </div>
 
+      <DiffusionCalculator />
+
       <WhatThisTeachesSection />
+
+      <div id="designlab">
+        <DesignLabSection />
+      </div>
 
       <div id="ai">
         <AIConnectionSection />
       </div>
+
+      <RoadmapSection />
 
       <LimitationsSection />
 

@@ -1,5 +1,5 @@
 import { useRef, useEffect, useState, useCallback } from "react";
-import { buildInitialGrid, runDiffusion, computeMetrics, GRID } from "../simulation";
+import { buildInitialGrid, runDiffusion, computeMetrics, computeViabilityScore, scoreLabel, GRID } from "../simulation";
 
 const CANVAS_SIZE = 350;
 const CELL_SIZE = CANVAS_SIZE / GRID;
@@ -122,6 +122,7 @@ export default function SimulationSection({ sectionRef }) {
       const { grid, isChannel } = buildInitialGrid(channelMode);
       const result = runDiffusion(grid, isChannel, diffusionRate, iterations);
       const m = computeMetrics(result, survivalThreshold);
+      m.viabilityScore = computeViabilityScore(m);
       setMetrics(m);
       drawGrid(canvasRef.current, result, isChannel, survivalThreshold);
       setIsRunning(false);
@@ -301,7 +302,21 @@ export default function SimulationSection({ sectionRef }) {
 
             {/* Metrics */}
             {hasRun && metrics && (
-              <div className="grid grid-cols-2 gap-3">
+              <div className="space-y-3">
+                {/* Viability score banner */}
+                {(() => {
+                  const s = scoreLabel(metrics.viabilityScore);
+                  return (
+                    <div className={`rounded-xl border px-5 py-4 flex items-center justify-between ${s.bg}`}>
+                      <div>
+                        <div className="text-xs font-semibold uppercase tracking-widest text-slate-500 mb-1">Viability Score</div>
+                        <div className={`text-sm font-semibold ${s.color}`}>{s.label}</div>
+                      </div>
+                      <div className={`text-4xl font-black ${s.color}`}>{metrics.viabilityScore.toFixed(0)}</div>
+                    </div>
+                  );
+                })()}
+                <div className="grid grid-cols-2 gap-3">
                 <MetricCard
                   label="Tissue above survival threshold"
                   value={`${metrics.percentHealthy}%`}
@@ -322,6 +337,7 @@ export default function SimulationSection({ sectionRef }) {
                   value={`${metrics.minLevel}%`}
                   color="bg-slate-700/60 border-slate-600 text-slate-300"
                 />
+              </div>
               </div>
             )}
 

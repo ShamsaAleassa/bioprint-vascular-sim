@@ -1,41 +1,45 @@
 const stats = [
   {
-    icon: "🏥",
+    icon: "⏳",
     value: "354+",
-    label: "Patients currently waiting for donors",
-    detail: "MoHAP's Hayat portal lists over 354 patients waiting for organ donors across the UAE.",
-    citation: "MoHAP Hayat",
+    label: "Patients waiting for donors — UAE Hayat",
+    detail: "MoHAP's live Hayat portal lists 354+ patients currently waiting for organ donors across the UAE. This is a live snapshot, not a fixed annual figure.",
+    citation: "MoHAP Hayat (live)",
+  },
+  {
+    icon: "📈",
+    value: "397+",
+    label: "Total Hayat transplants since 2017",
+    detail: "MoHAP's Hayat page reports 397+ transplants completed since the national program launched in 2017. Numbers are updated as a live public snapshot.",
+    citation: "MoHAP Hayat (live)",
   },
   {
     icon: "💉",
     value: "1,090",
-    label: "Organ transplants through Hayat since 2017",
-    detail: "Abu Dhabi reported 1,090 cumulative organ transplants since the Hayat program launched in 2017.",
+    label: "Abu Dhabi transplants through Hayat, 2017–2024",
+    detail: "The Department of Health Abu Dhabi reported 1,090 cumulative organ transplants through Hayat from program launch through end of 2024.",
     citation: "Department of Health Abu Dhabi 2025",
   },
   {
     icon: "📊",
     value: "290",
-    label: "Abu Dhabi transplants in 2024",
-    detail:
-      "2024 breakdown: 142 kidney, 117 liver, 22 lung, 7 heart, and 2 pancreas transplants in Abu Dhabi alone.",
+    label: "Abu Dhabi transplants in 2024 alone",
+    detail: "2024 breakdown: 142 kidney, 117 liver, 22 lung, 7 heart, and 2 pancreas transplants in Abu Dhabi — the highest annual total since Hayat launched.",
     citation: "Department of Health Abu Dhabi 2025",
   },
   {
     icon: "🫀",
     value: "73",
     label: "Dubai kidney transplants in 2025",
-    detail:
-      "Dubai Health Authority reported 73 kidney transplants in 2025 — up from 50 in 2024, reflecting growing capacity.",
+    detail: "Dubai Health Authority reported 73 kidney transplants in 2025 — a 46% increase compared with 50 in 2024. Reflects growing transplant infrastructure in Dubai.",
     citation: "Dubai Media Office 2026",
   },
   {
     icon: "🌍",
-    value: "IRODaT",
-    label: "UAE tracked in global transplant registry",
-    detail:
-      "The International Registry on Organ Donation and Transplantation (IRODaT) tracks UAE 2025 transplant activity including kidney, liver, heart, and lung.",
-    citation: "IRODaT UAE 2025",
+    value: "+46%",
+    label: "Year-on-year kidney transplant growth in Dubai",
+    detail: "Dubai went from 50 kidney transplants in 2024 to 73 in 2025. This reflects capacity expansion, not just donor availability — an important distinction.",
+    citation: "Dubai Media Office 2026",
   },
 ];
 
@@ -104,11 +108,16 @@ export default function UAEContextSection() {
 
         {/* Transition sentence */}
         <div className="bg-gradient-to-r from-blue-50 to-indigo-50 border border-blue-100 rounded-2xl p-6">
-          <p className="text-slate-700 leading-relaxed text-base md:text-lg">
-            <strong className="text-slate-900">The UAE is making real progress in transplantation,</strong> but
-            donor organs are still limited. Bioprinting is not a replacement today — but it helps us ask a
-            deeper question:{" "}
+          <p className="text-slate-700 leading-relaxed text-base md:text-lg mb-3">
+            <strong className="text-slate-900">The UAE's transplant system is growing rapidly,</strong> but
+            donor organs remain limited — demand structurally exceeds supply. Bioprinting is not a replacement
+            today, but it helps us ask a deeper question:{" "}
             <em className="text-blue-800">what would it actually take to engineer functional tissue?</em>
+          </p>
+          <p className="text-slate-500 text-sm">
+            These figures show the scale of the challenge. This project explores how future technologies like
+            bioprinting and vascular scaffold optimization could one day support tissue engineering research —
+            not as a near-term clinical solution, but as a direction worth understanding.
           </p>
         </div>
       </div>

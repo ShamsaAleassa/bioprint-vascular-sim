@@ -20,8 +20,8 @@ export default function Navbar({ onRunSimulation }) {
             { label: "UAE Data", id: "uae" },
             { label: "Problem", id: "problem" },
             { label: "Simulation", id: "simulation" },
-            { label: "AI", id: "ai" },
-            { label: "Sources", id: "sources" },
+            { label: "Design Lab", id: "designlab" },
+            { label: "Roadmap", id: "sources" },
           ].map((item) => (
             <button
               key={item.id}
