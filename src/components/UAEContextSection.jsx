@@ -8,9 +8,9 @@ const stats = [
   },
   {
     icon: "📈",
-    value: "397+",
-    label: "Total Hayat transplants since 2017",
-    detail: "MoHAP's Hayat page reports 397+ transplants completed since the national program launched in 2017. Numbers are updated as a live public snapshot.",
+    value: "1,216",
+    label: "Total organs transplanted through Hayat",
+    detail: "MoHAP reports 1,216 organs successfully transplanted across the UAE through the Hayat program, with 1,167 patients receiving life-saving transplants.",
     citation: "MoHAP Hayat (live)",
   },
   {

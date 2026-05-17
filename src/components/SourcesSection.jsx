@@ -3,9 +3,9 @@ const sources = [
     category: "UAE Program",
     title: "UAE Ministry of Health and Prevention — Hayat Program",
     description:
-      "The national organ donation and transplantation program. MoHAP lists Hayat's objectives as regulating donation/transplantation, caring for patients with organ deficiencies, and improving community health. Live page includes 354+ waiting and 397+ transplants from 2017.",
+      "The national organ donation and transplantation program. MoHAP reports 32,704 registered donors, 1,216 organs transplanted, and 1,167 patients who have received transplants through Hayat. Live page — figures are updated regularly.",
     tag: "MoHAP Hayat (live)",
-    url: "https://www.mohap.gov.ae/en/services/hayat",
+    url: "https://mohap.gov.ae/en/more/hayat",
   },
   {
     category: "UAE Transplant Data",
