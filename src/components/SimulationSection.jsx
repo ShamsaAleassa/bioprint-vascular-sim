@@ -77,7 +77,7 @@ function Slider({ label, value, min, max, step, onChange, format }) {
   return (
     <div className="flex flex-col gap-1.5">
       <div className="flex justify-between items-center">
-        <label className="text-sm font-medium text-slate-700">{label}</label>
+        <label className="text-sm font-medium text-white">{label}</label>
         <span className="text-sm font-semibold text-blue-700 bg-blue-50 px-2 py-0.5 rounded-md">
           {format ? format(value) : value}
         </span>
@@ -167,7 +167,7 @@ export default function SimulationSection({ sectionRef }) {
         <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
           Nutrient diffusion in engineered tissue
         </h2>
-        <p className="text-slate-400 text-lg mb-12 max-w-2xl">
+        <p className="text-slate-300 text-lg mb-12 max-w-2xl">
           This simplified 2D model shows how channel design affects nutrient distribution in a{" "}
           {GRID}×{GRID} grid of tissue. Adjust the parameters and compare channel patterns to see the
           difference vascularization makes.
@@ -178,7 +178,7 @@ export default function SimulationSection({ sectionRef }) {
           <div className="space-y-7">
             {/* Channel mode selector */}
             <div>
-              <p className="text-sm font-semibold text-slate-300 mb-3 uppercase tracking-wider">
+              <p className="text-sm font-semibold text-white mb-3 uppercase tracking-wider">
                 Channel Pattern
               </p>
               <div className="space-y-3">
@@ -189,14 +189,14 @@ export default function SimulationSection({ sectionRef }) {
                     className={`w-full text-left rounded-xl border p-4 transition-all duration-150 ${
                       channelMode === mode.id
                         ? "border-blue-500 bg-blue-900/40 text-white"
-                        : "border-slate-700 bg-slate-800 text-slate-400 hover:border-slate-500 hover:text-slate-200"
+                        : "border-slate-600 bg-slate-800 text-slate-200 hover:border-slate-400 hover:text-white"
                     }`}
                   >
                     <div className="flex items-center gap-3">
                       <span className="text-xl">{mode.icon}</span>
                       <div>
                         <div className="font-semibold text-sm">{mode.label}</div>
-                        <div className="text-xs text-slate-500 mt-0.5">{mode.description}</div>
+                        <div className="text-xs text-slate-300 mt-0.5">{mode.description}</div>
                       </div>
                       {channelMode === mode.id && (
                         <div className="ml-auto w-2 h-2 bg-blue-400 rounded-full" />
@@ -208,8 +208,8 @@ export default function SimulationSection({ sectionRef }) {
             </div>
 
             {/* Sliders */}
-            <div className="bg-slate-800 rounded-2xl p-5 space-y-5">
-              <p className="text-sm font-semibold text-slate-300 uppercase tracking-wider">Parameters</p>
+            <div className="bg-slate-700 rounded-2xl p-5 space-y-5">
+              <p className="text-sm font-semibold text-white uppercase tracking-wider">Parameters</p>
               <Slider
                 label="Diffusion Rate"
                 value={diffusionRate}
@@ -264,7 +264,7 @@ export default function SimulationSection({ sectionRef }) {
               </button>
               <button
                 onClick={reset}
-                className="px-5 py-3 rounded-xl border border-slate-600 text-slate-400 hover:text-white hover:border-slate-400 transition-colors duration-150 text-sm font-medium"
+                className="px-5 py-3 rounded-xl border border-slate-500 text-slate-200 hover:text-white hover:border-white transition-colors duration-150 text-sm font-medium"
               >
                 Reset
               </button>
@@ -332,7 +332,7 @@ export default function SimulationSection({ sectionRef }) {
             )}
 
             {/* Disclaimer */}
-            <p className="text-xs text-slate-600 text-center">
+            <p className="text-xs text-slate-400 text-center">
               Simplified 2D model — not a real biological measurement. See Limitations section.
             </p>
           </div>
